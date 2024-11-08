@@ -2,7 +2,7 @@
 
 **Here, you will find the projects I am doing during my study in 42 Warsaw.**
 
-### Project Name
+### Projects
 * **Libft** - Finished. _Mark - 100_
 
 ***
